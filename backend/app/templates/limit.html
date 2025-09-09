@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="max-w-2xl mx-auto">
+  <div class="alert alert-warning shadow mb-4">
+    <span>{{ message }}</span>
+  </div>
+  <div class="card bg-base-100 shadow">
+    <div class="card-body">
+      <h2 class="card-title">Session limit reached</h2>
+      <p>You’ve used your 3 conversions for this session. <b>Refresh the page</b> to start a new session with fresh credits.</p>
+      <a href="/" class="btn btn-primary mt-2">Refresh now</a>
+    </div>
+  </div>
+</div>
+{% endblock %}
